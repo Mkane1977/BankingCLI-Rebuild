@@ -3,10 +3,10 @@ package com.bank.model;
 import java.math.BigDecimal;
 
 public class BankAccount {
-    private int accountNumber;
-    private String accountType;
+    private final int accountNumber;
+    private final String accountType;
     private BigDecimal balance;
-    private Customer owner;
+    private final Customer owner;
 
 
     public BankAccount(int accountNumber,String accountType,Customer owner){
